@@ -1,0 +1,11 @@
+{
+  "project": "Dragonfly Chemistry",
+  "discipline": "Chemistry",
+  "volume": 2,
+  "repository": "dragonfly-chemistry-2",
+  "previous_volume": "dragonfly-chemistry",
+  "active_until_full": "dragonfly-chemistry",
+  "next_volume": "dragonfly-chemistry-2",
+  "central_source": "andradepsa/dragonfly",
+  "limit_bytes": 1000000000
+}
